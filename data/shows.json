@@ -940,5 +940,27 @@
     "absent": [
       "阿鱼"
     ]
+  },
+  {
+    "id": 85,
+    "date": "2026-12-11",
+    "time": "",
+    "venue": "百联南方购物中心",
+    "note": "",
+    "special": false,
+    "absent": [
+      "阿鱼"
+    ]
+  },
+  {
+    "id": 86,
+    "date": "2026-12-12",
+    "time": "",
+    "venue": "百联南方购物中心",
+    "note": "",
+    "special": false,
+    "absent": [
+      "阿鱼"
+    ]
   }
 ]
